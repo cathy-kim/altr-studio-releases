@@ -4,6 +4,6 @@
 
 - 최신 버전: [OpenCharacter-arm64.dmg](https://github.com/cathy-kim/open-character-releases/releases/latest/download/OpenCharacter-arm64.dmg)
 - 앱은 새 버전이 나오면 스스로 알려 주고 업데이트합니다.
-- 아직 Apple 서명 전 빌드입니다. 처음 열 때 막히면 시스템 설정 → 개인정보 보호 및 보안 → '그래도 열기' 를 누르세요.
+- Apple Developer ID 로 서명·공증된 앱입니다(0.6.6 부터).
 
 이 저장소에는 릴리스 파일만 있습니다.
