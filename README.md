@@ -1,9 +1,25 @@
-# OpenCharacter — macOS 앱 배포
+# ALTR Studio
 
-[open.altr.bio](https://open.altr.bio) 의 macOS 앱(Apple 실리콘)을 받는 곳입니다.
+Create characters, write interactive stories, and build visual novels with [ALTR Studio](https://studio.altr.bio/).
 
-- 최신 버전: [OpenCharacter-arm64.dmg](https://github.com/cathy-kim/open-character-releases/releases/latest/download/OpenCharacter-arm64.dmg)
-- 앱은 새 버전이 나오면 스스로 알려 주고 업데이트합니다.
-- Apple Developer ID 로 서명·공증된 앱입니다(0.6.6 부터).
+## Download ALTR Studio
 
-이 저장소에는 릴리스 파일만 있습니다.
+Choose the installer for your computer. These links always point to the latest release.
+
+| Platform | Installer |
+| --- | --- |
+| macOS on Apple silicon (M-series) | [Download for Apple silicon (.dmg)](https://github.com/cathy-kim/altr-studio-releases/releases/latest/download/ALTR-Studio-arm64.dmg) |
+| macOS on Intel | [Download for Intel Mac (.dmg)](https://github.com/cathy-kim/altr-studio-releases/releases/latest/download/ALTR-Studio-x64.dmg) |
+| Windows on Intel or AMD (x64) | [Download for Windows (.exe)](https://github.com/cathy-kim/altr-studio-releases/releases/latest/download/ALTR-Studio-x64-setup.exe) |
+
+**Mac** — Open the Apple menu and choose **About This Mac** to check your chip or processor. Open the disk image and drag ALTR Studio into Applications. The macOS app is signed and notarized.
+
+**Windows** — Run the downloaded installer and follow the prompts.
+
+## Updates and release notes
+
+ALTR Studio checks for updates automatically. To check manually, open **Settings → About** in the desktop app.
+
+[Read the latest release notes](https://github.com/cathy-kim/altr-studio-releases/releases/latest) · [Browse all releases](https://github.com/cathy-kim/altr-studio-releases/releases)
+
+This repository hosts desktop installers, update manifests, and release notes. Release notes are published in English.
